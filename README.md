@@ -26,10 +26,12 @@
 <h3 align="center">🚀 My Projects</h3>
 
 <p align="center">
-  <a href="https://github.com/MuhafizKhairi/tugas2-crud"><img src="https://img.shields.io/badge/TUGAS2--CRUD-E91E63?style=for-the-badge&logo=javascript&logoColor=white" alt="tugas2-crud" /></a>
-  <a href="https://github.com/MuhafizKhairi/P-Uang"><img src="https://img.shields.io/badge/P--UANG-D32F2F?style=for-the-badge&logo=html5&logoColor=white" alt="P-Uang" /></a>
-  <a href="https://github.com/MuhafizKhairi/sistem-kasir"><img src="https://img.shields.io/badge/SISTEM--KASIR-4F5B93?style=for-the-badge&logo=php&logoColor=white" alt="sistem-kasir" /></a>
-  <a href="https://github.com/MuhafizKhairi/Uts-Main"><img src="https://img.shields.io/badge/UTS--MAIN-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Uts-Main" /></a>
+  <a href="https://github.com/MuhafizKhairi/HaeMuse"><img src="https://img.shields.io/badge/HAEMUSE-7C3AED?style=for-the-badge&logo=electron&logoColor=white" alt="HaeMuse" /></a>
+  <a href="https://github.com/MuhafizKhairi/musetank"><img src="https://img.shields.io/badge/MUSETANK-111827?style=for-the-badge&logo=javascript&logoColor=white" alt="musetank" /></a>
+  <a href="https://github.com/MuhafizKhairi/WibuStream"><img src="https://img.shields.io/badge/WIBUSTREAM-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="WibuStream" /></a>
+  <a href="https://github.com/MuhafizKhairi/MusangAPI"><img src="https://img.shields.io/badge/MUSANGAPI-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="MusangAPI" /></a>
+  <a href="https://github.com/MuhafizKhairi/sumber-urip-store"><img src="https://img.shields.io/badge/SUMBER--URIP--STORE-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="sumber-urip-store" /></a>
+  <a href="https://github.com/MuhafizKhairi/rea-gemini-cli"><img src="https://img.shields.io/badge/REA--GEMINI--CLI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="rea-gemini-cli" /></a>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
